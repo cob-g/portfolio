@@ -613,6 +613,24 @@ h2.stitle span {
   overflow: hidden;
 }
 
+/* Hero dot matrix (drawn by hero-dots.js) */
+.hero-dots {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: clamp(150px, 30vh, 280px);
+  pointer-events: none;
+  z-index: 0;
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 35%);
+  mask-image: linear-gradient(to bottom, transparent 0%, #000 35%);
+}
+
+#hero > .wrap {
+  position: relative;
+  z-index: 1;
+}
+
 .hero-grid {
   display: grid;
   grid-template-columns: 1.15fr 0.85fr;
